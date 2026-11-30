@@ -35,9 +35,9 @@ export const projects: Project[] = [
         type: "Personal Project",
 
         overview:
-            "Speaking-practice web app that marks filler words, mid-phrase pauses, and repeats in your answers, with speech transcribed privately in the browser.",
+            "Speaking-practice web app that marks filler words, mid-phrase pauses, and repeats in your answers, with interview practice from behavioral stories to coding, and speech transcribed privately in the browser.",
 
-        tech: ["TypeScript", "React", "Whisper", "Supabase", "Gemini", "Stripe", "Cloudflare"],
+        tech: ["TypeScript", "React", "Whisper", "WebAssembly", "Supabase", "Gemini", "Stripe", "Cloudflare"],
 
         contributions: [],
 
