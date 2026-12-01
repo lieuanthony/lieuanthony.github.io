@@ -89,7 +89,7 @@ export const floont: CaseStudy = {
                 },
                 {
                     list: [
-                        { term: "Coding interviews.", text: "249 coding problems, talked through out loud for up to 45 minutes, transcribed in pieces while you speak. An optional editor runs Python, JavaScript, Java, or C++ on the problem's examples, entirely in the browser. The score counts the steps an interviewer listens for: restating the problem, edge cases, approaches, complexity, and trade-offs." },
+                        { term: "Coding interviews.", text: "249 coding problems, talked through out loud for up to 45 minutes, transcribed in pieces while you speak. An optional editor runs Python, JavaScript, Java, or C++ on the problem's examples, entirely in the browser. The score counts only fillers and repeats per minute, so pauses to think cost nothing. On Plus, Gemini reviews how the problem was talked through." },
                         { term: "System design.", text: "12 design questions answered while drawing boxes and arrows on a canvas I built for it. The diagram is stored as text, never as an image, so it can be redrawn on the results page and read by Gemini." },
                         { term: "A focus and its method.", text: "In onboarding, people pick what feels hardest, from the options that fit what they practice for: behavioral questions, thinking on the spot, or getting to the point. The daily path, the question sets, and the drills all work on it, and the results page checks the method, for example whether the first sentence gave the answer." },
                         { term: "A story bank.", text: "For behavioral questions, people write down a few real moments once and tag what each can show: leading, a mistake, a disagreement, a hard call. Under a question, the story that fits shows with its notes and the part to tell. The form coaches as you write, asking for the situation, what you did, and how it ended, because a story without those doesn't answer anything." },
@@ -98,7 +98,7 @@ export const floont: CaseStudy = {
                 {
                     figure: {
                         src: "/assets/images/floont_coding.png",
-                        alt: "Coding interview room for Two Sum, with the eight steps to talk through, the problem and its examples on the left, and a Python solution on the right that passed both examples",
+                        alt: "Coding interview room for Two Sum, with the problem and its examples on the left, and a Python solution on the right that passed both examples",
                         caption: "The coding room. Talk it through out loud, and optionally run your code on the examples. Here Python runs in the browser through WebAssembly.",
                     },
                 },
